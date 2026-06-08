@@ -563,6 +563,48 @@ h3 {
   margin-bottom: 12px;
 }
 
+.meta {
+  color: var(--muted);
+  font-size: 0.92rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.article-card,
+.job-card {
+  display: grid;
+  gap: 12px;
+}
+
+.article-card a,
+.job-card a {
+  color: var(--green-dark);
+  font-weight: 900;
+}
+
+.job-card {
+  grid-template-columns: 1fr auto;
+  align-items: start;
+}
+
+.job-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.testimonial-wide {
+  display: grid;
+  grid-template-columns: 0.9fr 1.6fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.testimonial-wide .profile-photo {
+  min-height: 150px;
+  border-radius: var(--radius);
+}
+
 .logo-strip {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
@@ -801,6 +843,11 @@ h3 {
   }
 
   .story-item {
+    grid-template-columns: 1fr;
+  }
+
+  .job-card,
+  .testimonial-wide {
     grid-template-columns: 1fr;
   }
 
