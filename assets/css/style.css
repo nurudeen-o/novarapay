@@ -191,6 +191,21 @@ select:focus-visible {
   padding: 72px 24px;
 }
 
+.page-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(280px, 0.55fr);
+  gap: 44px;
+  align-items: end;
+  border-bottom: 1px solid var(--line);
+}
+
+.hero-summary {
+  padding: 26px;
+  border-radius: var(--radius);
+  background: var(--soft);
+  border: 1px solid var(--line);
+}
+
 .main-placeholder {
   min-height: 45vh;
 }
@@ -392,6 +407,103 @@ h3 {
 
 .metric-list strong {
   color: var(--green-dark);
+}
+
+.stat-row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 28px;
+}
+
+.stat-tile {
+  padding: 22px;
+  border-radius: var(--radius);
+  background: #fff;
+  border: 1px solid var(--line);
+}
+
+.stat-tile strong {
+  display: block;
+  color: var(--navy);
+  font-size: 1.8rem;
+  line-height: 1.1;
+}
+
+.stat-tile span {
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.story-list {
+  display: grid;
+  gap: 18px;
+  margin-top: 28px;
+}
+
+.story-item {
+  display: grid;
+  grid-template-columns: 72px 1fr;
+  gap: 18px;
+  align-items: start;
+}
+
+.story-item time,
+.service-number {
+  display: grid;
+  place-items: center;
+  min-height: 48px;
+  border-radius: var(--radius);
+  background: #eaf7f1;
+  color: var(--green-dark);
+  font-weight: 900;
+}
+
+.check-list {
+  list-style: none;
+  margin: 18px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.check-list li {
+  position: relative;
+  padding-left: 28px;
+  color: #344258;
+}
+
+.check-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 9px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--green);
+}
+
+.service-card {
+  display: grid;
+  gap: 12px;
+}
+
+.service-card .service-number {
+  width: 52px;
+}
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  counter-reset: steps;
+}
+
+.process-step {
+  padding: 22px;
+  border-left: 3px solid var(--green);
+  background: #fff;
 }
 
 .logo-strip {
@@ -624,7 +736,14 @@ h3 {
   .grid-3,
   .grid-4,
   .split,
-  .logo-strip {
+  .logo-strip,
+  .page-hero,
+  .stat-row,
+  .process-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .story-item {
     grid-template-columns: 1fr;
   }
 
