@@ -605,6 +605,89 @@ h3 {
   border-radius: var(--radius);
 }
 
+.contact-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(320px, 0.55fr);
+  gap: 34px;
+  align-items: start;
+}
+
+.form-card {
+  padding: 30px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.form-field {
+  display: grid;
+  gap: 7px;
+}
+
+.form-field.full {
+  grid-column: 1 / -1;
+}
+
+label {
+  font-weight: 800;
+  color: var(--navy);
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 13px 14px;
+  font: inherit;
+  color: var(--ink);
+  background: #fff;
+}
+
+textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+.field-error {
+  min-height: 20px;
+  color: #b42318;
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+.form-status {
+  margin-top: 16px;
+  font-weight: 800;
+}
+
+.form-status.success {
+  color: var(--green-dark);
+}
+
+.form-status.error {
+  color: #b42318;
+}
+
+.contact-card {
+  display: grid;
+  gap: 18px;
+}
+
+.contact-item {
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--line);
+}
+
+.contact-item:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
 .logo-strip {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
@@ -847,7 +930,9 @@ h3 {
   }
 
   .job-card,
-  .testimonial-wide {
+  .testimonial-wide,
+  .contact-grid,
+  .form-grid {
     grid-template-columns: 1fr;
   }
 
