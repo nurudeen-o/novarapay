@@ -544,13 +544,16 @@ h3 {
 }
 
 .profile-photo {
-  min-height: 190px;
-  display: grid;
-  place-items: center;
+  height: 190px;
   background: linear-gradient(135deg, #dceee9, #eef5f8);
-  color: var(--navy);
-  font-size: 3rem;
-  font-weight: 900;
+  overflow: hidden;
+}
+
+.profile-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
 }
 
 .profile-body {
@@ -601,7 +604,7 @@ h3 {
 }
 
 .testimonial-wide .profile-photo {
-  min-height: 150px;
+  height: 150px;
   border-radius: var(--radius);
 }
 
