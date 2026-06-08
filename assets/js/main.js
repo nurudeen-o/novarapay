@@ -64,3 +64,23 @@ if (contactForm) {
     }
   });
 }
+
+document.querySelectorAll('[data-faq-question]').forEach((button) => {
+  button.addEventListener('click', () => {
+    const answer = document.getElementById(button.getAttribute('aria-controls'));
+    const isOpen = button.getAttribute('aria-expanded') === 'true';
+
+    document.querySelectorAll('[data-faq-question]').forEach((item) => {
+      item.setAttribute('aria-expanded', 'false');
+      const panel = document.getElementById(item.getAttribute('aria-controls'));
+      if (panel) {
+        panel.classList.remove('is-open');
+      }
+    });
+
+    button.setAttribute('aria-expanded', String(!isOpen));
+    if (answer) {
+      answer.classList.toggle('is-open', !isOpen);
+    }
+  });
+});
